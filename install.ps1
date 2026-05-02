@@ -1,5 +1,5 @@
 # openclaw-installer — install.ps1
-# https://github.com/yodalai/openclaw-installer
+# https://github.com/EzAuto399/openclaw-installer
 # Author: Yo-Da Lai (https://yodalai.xyz)
 # License: MIT
 # Wraps the official OpenClaw installer (https://github.com/openclaw/openclaw, MIT).
@@ -25,7 +25,7 @@ Write-Host @"
 
   ╔════════════════════════════════════════════════╗
   ║   OpenClaw 🦞 — Install (Windows)              ║
-  ║   yodalai/openclaw-installer                   ║
+  ║   EzAuto399/openclaw-installer                   ║
   ║                                                ║
   ║   Yo-Da Lai (yodalai.xyz) — independent tool   ║
   ╚════════════════════════════════════════════════╝

@@ -21,13 +21,13 @@ This is an **independent third-party tool** built and maintained by [Yo-Da Lai](
 ### macOS / Linux / WSL2
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/yodalai/openclaw-installer/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/EzAuto399/openclaw-installer/main/install.sh | bash
 ```
 
 Or clone and run locally:
 
 ```bash
-git clone https://github.com/yodalai/openclaw-installer.git
+git clone https://github.com/EzAuto399/openclaw-installer.git
 cd openclaw-installer
 chmod +x install.sh
 ./install.sh
@@ -38,13 +38,13 @@ chmod +x install.sh
 Run as a normal user (winget will elevate as needed):
 
 ```powershell
-irm https://raw.githubusercontent.com/yodalai/openclaw-installer/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/EzAuto399/openclaw-installer/main/install.ps1 | iex
 ```
 
 Or download and run locally:
 
 ```powershell
-git clone https://github.com/yodalai/openclaw-installer.git
+git clone https://github.com/EzAuto399/openclaw-installer.git
 cd openclaw-installer
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
@@ -64,7 +64,7 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1
 `curl | bash` should always be inspected. To review before executing:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/yodalai/openclaw-installer/main/install.sh -o install.sh
+curl -fsSL https://raw.githubusercontent.com/EzAuto399/openclaw-installer/main/install.sh -o install.sh
 less install.sh        # read it
 chmod +x install.sh
 ./install.sh
